@@ -1,8 +1,8 @@
 {
   "ticker": "DX-Y.NYB",
   "source": "Yahoo Finance / stooq",
-  "last_updated": "2026-12-11T11:57:15Z",
-  "rows": 4518,
+  "last_updated": "2026-12-12T12:12:57Z",
+  "rows": 4519,
   "date_from": "2009-01-02",
-  "date_to": "2026-12-10"
+  "date_to": "2026-12-11"
 }
